@@ -3,7 +3,7 @@
  "package": "pywhatwgurl",
  "version": "1.0.0",
  "title": "مكتبة pywhatwgurl للغة APL",
- "description": "مكتبة pywhatwgurl للغة APL. كلمات عربية للغة APL تلف حزمة pywhatwgurl.",
+ "description": "تحليل الروابط وفق معيار WHATWG بأسماء عربية: الترميز والمنافذ.",
  "entry": "pywhatwgurl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
